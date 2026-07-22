@@ -1,0 +1,22 @@
+product: android/app
+
+dependencies:
+  - $compose.foundation
+  - $compose.material3
+  - $libs.activity.compose
+  - $libs.appcompat
+
+settings:
+  android:
+    namespace: "com.jetbrains.sample.app"
+    applicationId: "com.jetbrains.sample.app"
+
+    versionCode: 1
+    versionName: "1.0.0"
+
+    compileSdk: 36
+    minSdk: 24
+    targetSdk: 36
+
+  compose: enabled
+  junit: junit-4
